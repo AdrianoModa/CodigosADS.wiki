@@ -15,13 +15,13 @@ pip install pgadmin4-1.3-py2.py3-none-any.whl
 </code>
 </pre>
 
-Configure?
+Configure pelo terminal:
 
 Escreva SERVER_MODE = False em lib/python2.7/site-packages/pgadmin4/config_local.py para rodar a configuração em modo usuário único:
 
 <code>echo "SERVER_MODE = False" >> lib/python2.7/site-packages/pgadmin4/config_local.py</code>
 
-Run
+Execute no terminal:
 
 <code>python lib/python2.7/site-packages/pgadmin4/pgAdmin4.py</code>
 
